@@ -1,4 +1,3 @@
-# Installation Guide 
 
 Portal:Deathmatch installation is very easy!
 <br><br>
