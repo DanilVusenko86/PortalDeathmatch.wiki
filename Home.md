@@ -1,1 +1,6 @@
-Welcome to the PortalDeathmatch wiki!
+# Welcome to the Portal:Deathmatch wiki!
+
+There you can get these Guides/Info:
+
+[Installation Guide](https://github.com/DanilVusenko86/PortalDeathmatch/wiki/Installation-Guide)<br>
+[Custom Maps](https://github.com/DanilVusenko86/PortalDeathmatch/wiki/Custom-Maps)
